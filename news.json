@@ -21,7 +21,7 @@
     "id": 123,
     "title": "Кулинарный мастер-класс «Всё в шоколаде!»",
     "description": "Приглашаем юных сладкоежек в шоколадную мастерскую.",
-    "expiry_date": null,
+    "expiry_date": "Tue Dec 08 2026 00:00:00 GMT+0300 (Moscow Standard Time)",
     "created_at": "Mon Nov 30 2026 00:00:00 GMT+0300 (Moscow Standard Time)",
     "image_url": "",
     "link": ""
