@@ -1271,8 +1271,8 @@
   {
     "id": 137,
     "title": "Афиша мероприятий январь",
-    "description": "Согреваем январь улыбками, творчеством и счастливыми моментами вместе с Кукой!",
-    "expiry_date": "Sun Jan 31 2027 00:00:00 GMT+0300 (Moscow Standard Time)",
+    "description": "",
+    "expiry_date": null,
     "created_at": null,
     "image_url": "",
     "link": ""
